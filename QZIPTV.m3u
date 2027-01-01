@@ -9,7 +9,7 @@ http://192.168.8.1:4022/rtp/239.61.4.4:1025
 http://192.168.8.1:4022/rtp/239.61.4.5:1025
 #EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="福建",福建旅游
 http://192.168.8.1:4022/rtp/239.61.4.6:1025
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="福建",福建经济生活
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://live.fanmingming.cn/tv/%E7%A6%8F%E5%BB%BA%E7%BB%8F%E6%B5%8E.png" group-title="福建",福建经济生活
 http://192.168.8.1:4022/rtp/239.61.4.7:1025
 #EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="福建",福建文体
 http://192.168.8.1:4022/rtp/239.61.5.44:1025
