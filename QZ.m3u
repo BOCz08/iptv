@@ -1,275 +1,275 @@
 #EXTM3U
-#EXTINF:-1 ,CCTV1
-rtp://239.61.4.176:1025
-#EXTINF:-1 ,CCTV2
-rtp://239.61.5.61:1025
-#EXTINF:-1 ,CCTV3
-rtp://239.61.4.120:1025
-#EXTINF:-1 ,CCTV4
-rtp://239.61.5.56:1025
-#EXTINF:-1 ,CCTV5
-rtp://239.61.4.121:1025
-#EXTINF:-1 ,CCTV5+
-rtp://239.61.5.58:1025
-#EXTINF:-1 ,CCTV6
-rtp://239.61.4.122:1025
-#EXTINF:-1 ,CCTV7
-rtp://239.61.5.62:1025
-#EXTINF:-1 ,CCTV8
-rtp://239.61.4.137:1025
-#EXTINF:-1 ,CCTV9
-rtp://239.61.5.59:1025
-#EXTINF:-1 ,CCTV10
-rtp://239.61.5.63:1025
-#EXTINF:-1 ,CCTV11
-rtp://239.61.4.21:1025
-#EXTINF:-1 ,CCTV12
-rtp://239.61.5.64:1025
-#EXTINF:-1 ,CCTV13
-rtp://239.61.4.23:1025
-#EXTINF:-1 ,CCTV14
-rtp://239.61.5.65:1025
-#EXTINF:-1 ,CCTV15
-rtp://239.61.4.25:1025
-#EXTINF:-1 ,CCTV16
-rtp://239.61.4.135:1025
-#EXTINF:-1 ,CCTV17
-rtp://239.61.5.158:1025
-#EXTINF:-1 ,CETV1
-rtp://239.61.5.53:1025
-#EXTINF:-1 ,CETV2
-rtp://239.61.5.169:1025
-#EXTINF:-1 ,CETV4
-rtp://239.61.5.196:1025
-#EXTINF:-1 ,CGTN
-rtp://239.61.4.19:1025
-#EXTINF:-1 ,CGTN俄语
-rtp://239.61.4.132:1025
-#EXTINF:-1 ,CGTN法语
-rtp://239.61.4.131:1025
-#EXTINF:-1 ,CGTN法语
-rtp://239.61.4.131:1025
-#EXTINF:-1 ,CGTN英文纪录
-rtp://239.61.4.133:1025
-#EXTINF:-1 ,CHC动作频道
-rtp://239.61.4.169:1025
-#EXTINF:-1 ,东方卫视4K
-rtp://239.61.4.215:1025  
-#EXTINF:-1 ,江苏卫视4K
-rtp://239.61.4.216:1025 
-#EXTINF:-1 ,浙江卫视4K
-rtp://239.61.4.217:1025 
-#EXTINF:-1 ,山东卫视4K
-rtp://239.61.4.218:1025 
-#EXTINF:-1 ,湖南卫视4K
-rtp://239.61.4.219:1025  
-#EXTINF:-1 ,四川卫视4K
-rtp://239.61.4.220:1025  
-#EXTINF:-1 ,北京卫视
-rtp://239.61.4.32:1025
-#EXTINF:-1 ,兵团卫视
-rtp://239.61.5.114:1025
-#EXTINF:-1 ,天津卫视
-rtp://239.61.5.67:1025
-#EXTINF:-1 ,东方卫视
-rtp://239.61.4.28:1025
-#EXTINF:-1 ,甘肃卫视
-rtp://239.61.5.111:1025
-#EXTINF:-1 ,广东卫视
-rtp://239.61.4.33:1025
-#EXTINF:-1 ,海南卫视
-rtp://239.61.5.190:1025
-#EXTINF:-1 ,海峡卫视
-rtp://239.61.5.45:1025
-#EXTINF:-1 ,河北卫视
-rtp://239.61.4.59:1025
-#EXTINF:-1 ,河南卫视
-rtp://239.61.4.61:1025
-#EXTINF:-1 ,黑龙江卫视
-rtp://239.61.4.34:1025
-#EXTINF:-1 ,湖北卫视
-rtp://239.61.4.36:1025
-#EXTINF:-1 ,湖南卫视
-rtp://239.61.4.31:1025
-#EXTINF:-1 ,广西卫视
-rtp://239.61.4.50:1025
-#EXTINF:-1 ,贵州卫视
-rtp://239.61.5.46:1025
-#EXTINF:-1 ,东南卫视
-rtp://239.61.4.114:1025
-#EXTINF:-1 ,江苏卫视
-rtp://239.61.4.30:1025
-#EXTINF:-1 ,江西卫视
-rtp://239.61.5.69:1025
-#EXTINF:-1 ,辽宁卫视
-rtp://239.61.5.68:1025
-#EXTINF:-1 ,南方卫视
-rtp://239.61.5.170:1025
-#EXTINF:-1 ,厦门卫视
-rtp://239.61.4.11:1025
-#EXTINF:-1 ,山东卫视
-rtp://239.61.4.37:1025
-#EXTINF:-1 ,山西卫视
-rtp://239.61.5.110:1025
-#EXTINF:-1 ,陕西卫视
-rtp://239.61.4.40:1025
-#EXTINF:-1 ,深圳卫视
-rtp://239.61.4.134:1025
-#EXTINF:-1 ,四川卫视
-rtp://239.61.5.160:1025
-#EXTINF:-1 ,吉林卫视
-rtp://239.61.5.109:1025
-#EXTINF:-1 ,宁夏卫视
-rtp://239.61.4.58:1025
-#EXTINF:-1 ,青海卫视
-rtp://239.61.4.62:1025
-#EXTINF:-1 ,浙江卫视
-rtp://239.61.4.29:1025
-#EXTINF:-1 ,三沙卫视
-rtp://239.61.5.191:1025
-#EXTINF:-1 ,内蒙古卫视
-rtp://239.61.5.112:1025
-#EXTINF:-1 ,新疆卫视
-rtp://239.61.5.113:1025
-#EXTINF:-1 ,西藏卫视
-rtp://239.61.5.115:1025
-#EXTINF:-1 ,云南卫视
-rtp://239.61.4.63:1025
-#EXTINF:-1 ,重庆卫视
-rtp://239.61.5.159:1025
-#EXTINF:-1 ,安徽卫视
-rtp://239.61.5.157:1025
-#EXTINF:-1 ,福建电视剧
-rtp://239.61.4.5:1025
-#EXTINF:-1 ,福建公共
-rtp://239.61.4.3:1025
-#EXTINF:-1 ,福建教育频道
-rtp://239.61.5.60:1025
-#EXTINF:-1 ,福建经济生活
-rtp://239.61.4.7:1025
-#EXTINF:-1 ,福建旅游
-rtp://239.61.4.6:1025
-#EXTINF:-1 ,福建少儿
-rtp://239.61.4.9:1025
-#EXTINF:-1 ,福建体育
-rtp://239.61.5.44:1025
-#EXTINF:-1 ,福建新闻
-rtp://239.61.4.4:1025
-#EXTINF:-1 ,福建综合
-rtp://239.61.4.1:1025
-#EXTINF:-1 ,福州新闻
-rtp://239.61.5.97:1025
-#EXTINF:-1 ,爱上4K
-rtp://239.61.5.164:1025
-#EXTINF:-1 ,百姓健康
-rtp://239.61.4.182:1025
-#EXTINF:-1 ,财富天下
-rtp://239.61.4.186:1025
-#EXTINF:-1 ,茶频道
-rtp://239.61.4.167:1025
-#EXTINF:-1 ,车迷
-rtp://239.61.4.178:1025
-#EXTINF:-1 ,党建频道
-rtp://239.61.5.50:1025
-#EXTINF:-1 ,党建频道2
-rtp://239.61.5.57:1025
-#EXTINF:-1 ,动漫秀场
-rtp://239.61.5.32:1025
-#EXTINF:-1 ,都市剧场
-rtp://239.61.5.33:1025
-#EXTINF:-1 ,发现之旅
-rtp://239.61.4.189:1025
-#EXTINF:-1 ,法治天地
-rtp://239.61.4.77:1025
-#EXTINF:-1 ,高网频道
-rtp://239.61.4.130:1025
-#EXTINF:-1 ,股评汇
-rtp://239.61.4.94:1025
-#EXTINF:-1 ,哈哈炫动
-rtp://239.61.4.72:1025
-#EXTINF:-1 ,欢笑剧场
-rtp://239.61.5.30:1025
-#EXTINF:-1 ,环球旅游
-rtp://239.61.4.180:1025
-#EXTINF:-1 ,纪实频道
-rtp://239.61.5.51:1025
-#EXTINF:-1 ,家庭理财
-rtp://239.61.4.185:1025
-#EXTINF:-1 ,嘉佳卡通
-rtp://239.61.4.74:1025
-#EXTINF:-1 ,交通广播
-rtp://239.61.5.155:1025
-#EXTINF:-1 ,金色频道
-rtp://239.61.4.80:1025
-#EXTINF:-1 ,金鹰纪实
-rtp://239.61.5.171:1025
-#EXTINF:-1 ,金鹰卡通
-rtp://239.61.5.107:1025
-#EXTINF:-1 ,聚鲨环球精选
-rtp://239.61.4.190:1025
-#EXTINF:-1 ,卡酷卡通
-rtp://239.61.5.108:1025
-#EXTINF:-1 ,快乐垂钓
-rtp://239.61.5.189:1025
-#EXTINF:-1 ,快乐购物
-rtp://239.61.5.192:1025
-#EXTINF:-1 ,老故事频道
-rtp://239.61.4.200:1025
-#EXTINF:-1 ,梨园
-rtp://239.61.4.170:1025
-#EXTINF:-1 ,龙岩新闻
-rtp://239.61.5.95:1025
-#EXTINF:-1 ,南平新闻
-rtp://239.61.5.92:1025
-#EXTINF:-1 ,宁德新闻
-rtp://239.61.5.96:1025
-#EXTINF:-1 ,莆田新闻
-rtp://239.61.5.94:1025
-#EXTINF:-1 ,全纪实
-rtp://239.61.5.31:1025
-#EXTINF:-1 ,泉州新闻
-rtp://239.61.5.98:1025
-#EXTINF:-1 ,融媒体直播
-rtp://239.61.4.142:1025
-#EXTINF:-1 ,三明慢直播1
-rtp://239.61.4.191:1025
-#EXTINF:-1 ,三明慢直播2
-rtp://239.61.4.192:1025
-#EXTINF:-1 ,三明慢直播3
-rtp://239.61.4.193:1025
-#EXTINF:-1 ,三明新闻
-rtp://239.61.5.93:1025
-#EXTINF:-1 ,厦门1套
-rtp://239.61.5.99:1025
-#EXTINF:-1 ,生活时尚
-rtp://239.61.5.25:1025
-#EXTINF:-1 ,四海钓鱼
-rtp://239.61.4.183:1025
-#EXTINF:-1 ,松溪慢直播
-rtp://239.61.4.141:1025
-#EXTINF:-1 ,文物宝库
-rtp://239.61.4.171:1025
-#EXTINF:-1 ,武术世界
-rtp://239.61.4.172:1025
-#EXTINF:-1 ,先锋乒羽
-rtp://239.61.4.168:1025
-#EXTINF:-1 ,新动漫
-rtp://239.61.4.173:1025
-#EXTINF:-1 ,新闻综合广播
-rtp://239.61.5.154:1025
-#EXTINF:-1 ,央广购物
-rtp://239.61.5.106:1025
-#EXTINF:-1 ,优购物
-rtp://239.61.5.131:1025
-#EXTINF:-1 ,优优宝贝
-rtp://239.61.4.179:1025
-#EXTINF:-1 ,游戏风云
-rtp://239.61.5.29:1025
-#EXTINF:-1 ,漳州新闻
-rtp://239.61.5.91:1025
-#EXTINF:-1 ,中国气象
-rtp://239.61.4.66:1025
-#EXTINF:-1 ,中华特产
-rtp://239.61.4.177:1025
-#EXTINF:-1 ,中学生
-rtp://239.61.4.188:1025
+#EXTINF:-1 tvg-id="CCTV1" tvg-name="CCTV1" tvg-logo="logos/2eed2e62df3de969.svg" group-title="央视",CCTV1
+http://192.168.8.100/rtp://239.61.4.176:1025
+#EXTINF:-1 tvg-id="CCTV2" tvg-name="CCTV2" tvg-logo="logos/50a75675abc87c5f.svg" group-title="央视",CCTV2
+http://192.168.8.100/rtp://239.61.5.61:1025
+#EXTINF:-1 tvg-id="CCTV3" tvg-name="CCTV3" tvg-logo="logos/8e2961eb0d57a2b3.svg" group-title="央视",CCTV3
+http://192.168.8.100/rtp://239.61.4.120:1025
+#EXTINF:-1 tvg-id="CCTV4" tvg-name="CCTV4" tvg-logo="logos/f8d7e43d00b2c4bb.svg" group-title="央视",CCTV4
+http://192.168.8.100/rtp://239.61.5.56:1025
+#EXTINF:-1 tvg-id="CCTV5" tvg-name="CCTV5" tvg-logo="logos/5ece13251d70d27b.svg" group-title="央视",CCTV5
+http://192.168.8.100/rtp://239.61.4.121:1025
+#EXTINF:-1 tvg-id="CCTV5+" tvg-name="CCTV5+" tvg-logo="logos/c64c43a781513612.svg" group-title="央视",CCTV5+
+http://192.168.8.100/rtp://239.61.5.58:1025
+#EXTINF:-1 tvg-id="CCTV6" tvg-name="CCTV6" tvg-logo="logos/1e4a86c9a401738b.svg" group-title="央视",CCTV6
+http://192.168.8.100/rtp://239.61.4.122:1025
+#EXTINF:-1 tvg-id="CCTV7" tvg-name="CCTV7" tvg-logo="logos/012055938bf17819.svg" group-title="央视",CCTV7
+http://192.168.8.100/rtp://239.61.5.62:1025
+#EXTINF:-1 tvg-id="CCTV8" tvg-name="CCTV8" tvg-logo="logos/fdde40369fbc6868.svg" group-title="央视",CCTV8
+http://192.168.8.100/rtp://239.61.4.137:1025
+#EXTINF:-1 tvg-id="CCTV9" tvg-name="CCTV9" tvg-logo="logos/047e0ab755d4aae7.svg" group-title="央视",CCTV9
+http://192.168.8.100/rtp://239.61.5.59:1025
+#EXTINF:-1 tvg-id="CCTV10" tvg-name="CCTV10" tvg-logo="logos/241388529a0fdfa2.svg" group-title="央视",CCTV10
+http://192.168.8.100/rtp://239.61.5.63:1025
+#EXTINF:-1 tvg-id="CCTV11" tvg-name="CCTV11" tvg-logo="logos/cba7d28c52ced575.svg" group-title="央视",CCTV11
+http://192.168.8.100/rtp://239.61.4.21:1025
+#EXTINF:-1 tvg-id="CCTV12" tvg-name="CCTV12" tvg-logo="logos/3abf61ed53e2be6e.svg" group-title="央视",CCTV12
+http://192.168.8.100/rtp://239.61.5.64:1025
+#EXTINF:-1 tvg-id="CCTV13" tvg-name="CCTV13" tvg-logo="logos/0b6bc8ddce1498f3.svg" group-title="央视",CCTV13
+http://192.168.8.100/rtp://239.61.4.23:1025
+#EXTINF:-1 tvg-id="CCTV14" tvg-name="CCTV14" tvg-logo="logos/4640c35ac79a28e7.svg" group-title="央视",CCTV14
+http://192.168.8.100/rtp://239.61.5.65:1025
+#EXTINF:-1 tvg-id="CCTV15" tvg-name="CCTV15" tvg-logo="logos/474b844309aadb9d.svg" group-title="央视",CCTV15
+http://192.168.8.100/rtp://239.61.4.25:1025
+#EXTINF:-1 tvg-id="CCTV16" tvg-name="CCTV16" tvg-logo="logos/c21e486019591e21.svg" group-title="央视",CCTV16
+http://192.168.8.100/rtp://239.61.4.135:1025
+#EXTINF:-1 tvg-id="CCTV17" tvg-name="CCTV17" tvg-logo="logos/23dde9a26b36575d.svg" group-title="央视",CCTV17
+http://192.168.8.100/rtp://239.61.5.158:1025
+#EXTINF:-1 tvg-id="CETV1" tvg-name="CETV1" tvg-logo="logos/cefd7b8f622c214a.svg" group-title="央视",CETV1
+http://192.168.8.100/rtp://239.61.5.53:1025
+#EXTINF:-1 tvg-id="CETV2" tvg-name="CETV2" tvg-logo="logos/5e0ae1f285de7c7c.svg" group-title="央视",CETV2
+http://192.168.8.100/rtp://239.61.5.169:1025
+#EXTINF:-1 tvg-id="CETV4" tvg-name="CETV4" tvg-logo="logos/3a7d351782cc23b6.svg" group-title="央视",CETV4
+http://192.168.8.100/rtp://239.61.5.196:1025
+#EXTINF:-1 tvg-id="CGTN" tvg-name="CGTN" tvg-logo="logos/d695bee1b658c8b1.svg" group-title="央视",CGTN
+http://192.168.8.100/rtp://239.61.4.19:1025
+#EXTINF:-1 tvg-id="CGTN俄语" tvg-name="CGTN俄语" tvg-logo="logos/8010521d3fa42017.svg" group-title="央视",CGTN俄语
+http://192.168.8.100/rtp://239.61.4.132:1025
+#EXTINF:-1 tvg-id="CGTN法语" tvg-name="CGTN法语" tvg-logo="logos/b5bb29cbbbfb5b6a.svg" group-title="央视",CGTN法语
+http://192.168.8.100/rtp://239.61.4.131:1025
+#EXTINF:-1 tvg-id="CGTN法语" tvg-name="CGTN法语" tvg-logo="logos/b5bb29cbbbfb5b6a.svg" group-title="央视",CGTN法语
+http://192.168.8.100/rtp://239.61.4.131:1025
+#EXTINF:-1 tvg-id="CGTN英文纪录" tvg-name="CGTN英文纪录" tvg-logo="logos/ee7fc28a2f0edbb6.svg" group-title="央视",CGTN英文纪录
+http://192.168.8.100/rtp://239.61.4.133:1025
+#EXTINF:-1 tvg-id="东方卫视4K" tvg-name="东方卫视4K" tvg-logo="logos/b577b857222b4e4a.svg" group-title="卫视",东方卫视4K
+http://192.168.8.100/rtp://239.61.4.215:1025
+#EXTINF:-1 tvg-id="江苏卫视4K" tvg-name="江苏卫视4K" tvg-logo="logos/67a592769af6176d.svg" group-title="卫视",江苏卫视4K
+http://192.168.8.100/rtp://239.61.4.216:1025
+#EXTINF:-1 tvg-id="浙江卫视4K" tvg-name="浙江卫视4K" tvg-logo="logos/d34fa44a003c706a.svg" group-title="卫视",浙江卫视4K
+http://192.168.8.100/rtp://239.61.4.217:1025
+#EXTINF:-1 tvg-id="山东卫视4K" tvg-name="山东卫视4K" tvg-logo="logos/f6a0d973306bb2ea.svg" group-title="卫视",山东卫视4K
+http://192.168.8.100/rtp://239.61.4.218:1025
+#EXTINF:-1 tvg-id="湖南卫视4K" tvg-name="湖南卫视4K" tvg-logo="logos/ec2ae02b72c8f6c1.svg" group-title="卫视",湖南卫视4K
+http://192.168.8.100/rtp://239.61.4.219:1025
+#EXTINF:-1 tvg-id="四川卫视4K" tvg-name="四川卫视4K" tvg-logo="logos/d8c21f5332f3da16.svg" group-title="卫视",四川卫视4K
+http://192.168.8.100/rtp://239.61.4.220:1025
+#EXTINF:-1 tvg-id="北京卫视" tvg-name="北京卫视" tvg-logo="logos/e1712f78f36d0842.svg" group-title="卫视",北京卫视
+http://192.168.8.100/rtp://239.61.4.32:1025
+#EXTINF:-1 tvg-id="兵团卫视" tvg-name="兵团卫视" tvg-logo="logos/6604831fe1d95b5e.svg" group-title="卫视",兵团卫视
+http://192.168.8.100/rtp://239.61.5.114:1025
+#EXTINF:-1 tvg-id="天津卫视" tvg-name="天津卫视" tvg-logo="logos/334d194db5f810bb.svg" group-title="卫视",天津卫视
+http://192.168.8.100/rtp://239.61.5.67:1025
+#EXTINF:-1 tvg-id="东方卫视" tvg-name="东方卫视" tvg-logo="logos/b46ca0d8931641a2.svg" group-title="卫视",东方卫视
+http://192.168.8.100/rtp://239.61.4.28:1025
+#EXTINF:-1 tvg-id="甘肃卫视" tvg-name="甘肃卫视" tvg-logo="logos/c992d84e1a44f5b8.svg" group-title="卫视",甘肃卫视
+http://192.168.8.100/rtp://239.61.5.111:1025
+#EXTINF:-1 tvg-id="广东卫视" tvg-name="广东卫视" tvg-logo="logos/e334d1d17b271cf4.svg" group-title="卫视",广东卫视
+http://192.168.8.100/rtp://239.61.4.33:1025
+#EXTINF:-1 tvg-id="海南卫视" tvg-name="海南卫视" tvg-logo="logos/6443bf9e0d357000.svg" group-title="卫视",海南卫视
+http://192.168.8.100/rtp://239.61.5.190:1025
+#EXTINF:-1 tvg-id="海峡卫视" tvg-name="海峡卫视" tvg-logo="logos/c7a1bc4318730072.svg" group-title="卫视",海峡卫视
+http://192.168.8.100/rtp://239.61.5.45:1025
+#EXTINF:-1 tvg-id="河北卫视" tvg-name="河北卫视" tvg-logo="logos/a06c54d4e53311e5.svg" group-title="卫视",河北卫视
+http://192.168.8.100/rtp://239.61.4.59:1025
+#EXTINF:-1 tvg-id="河南卫视" tvg-name="河南卫视" tvg-logo="logos/8fe989f23de85de9.svg" group-title="卫视",河南卫视
+http://192.168.8.100/rtp://239.61.4.61:1025
+#EXTINF:-1 tvg-id="黑龙江卫视" tvg-name="黑龙江卫视" tvg-logo="logos/c6115aadba0ca4b6.svg" group-title="卫视",黑龙江卫视
+http://192.168.8.100/rtp://239.61.4.34:1025
+#EXTINF:-1 tvg-id="湖北卫视" tvg-name="湖北卫视" tvg-logo="logos/01580dda5929a310.svg" group-title="卫视",湖北卫视
+http://192.168.8.100/rtp://239.61.4.36:1025
+#EXTINF:-1 tvg-id="湖南卫视" tvg-name="湖南卫视" tvg-logo="logos/9a9a664b8fa0479e.svg" group-title="卫视",湖南卫视
+http://192.168.8.100/rtp://239.61.4.31:1025
+#EXTINF:-1 tvg-id="广西卫视" tvg-name="广西卫视" tvg-logo="logos/9ead5a3254a59e00.svg" group-title="卫视",广西卫视
+http://192.168.8.100/rtp://239.61.4.50:1025
+#EXTINF:-1 tvg-id="贵州卫视" tvg-name="贵州卫视" tvg-logo="logos/09501ba7a05816f5.svg" group-title="卫视",贵州卫视
+http://192.168.8.100/rtp://239.61.5.46:1025
+#EXTINF:-1 tvg-id="东南卫视" tvg-name="东南卫视" tvg-logo="logos/9554c8902995fbc0.svg" group-title="卫视",东南卫视
+http://192.168.8.100/rtp://239.61.4.114:1025
+#EXTINF:-1 tvg-id="江苏卫视" tvg-name="江苏卫视" tvg-logo="logos/4558fcda19c1a99e.svg" group-title="卫视",江苏卫视
+http://192.168.8.100/rtp://239.61.4.30:1025
+#EXTINF:-1 tvg-id="江西卫视" tvg-name="江西卫视" tvg-logo="logos/def3925f4f88eeed.svg" group-title="卫视",江西卫视
+http://192.168.8.100/rtp://239.61.5.69:1025
+#EXTINF:-1 tvg-id="辽宁卫视" tvg-name="辽宁卫视" tvg-logo="logos/c542d7281261bce0.svg" group-title="卫视",辽宁卫视
+http://192.168.8.100/rtp://239.61.5.68:1025
+#EXTINF:-1 tvg-id="南方卫视" tvg-name="南方卫视" tvg-logo="logos/6330429e4aa9e688.svg" group-title="卫视",南方卫视
+http://192.168.8.100/rtp://239.61.5.170:1025
+#EXTINF:-1 tvg-id="厦门卫视" tvg-name="厦门卫视" tvg-logo="logos/44a2db5024fac698.svg" group-title="卫视",厦门卫视
+http://192.168.8.100/rtp://239.61.4.11:1025
+#EXTINF:-1 tvg-id="山东卫视" tvg-name="山东卫视" tvg-logo="logos/463fac588ee24708.svg" group-title="卫视",山东卫视
+http://192.168.8.100/rtp://239.61.4.37:1025
+#EXTINF:-1 tvg-id="山西卫视" tvg-name="山西卫视" tvg-logo="logos/9077713250bce559.svg" group-title="卫视",山西卫视
+http://192.168.8.100/rtp://239.61.5.110:1025
+#EXTINF:-1 tvg-id="陕西卫视" tvg-name="陕西卫视" tvg-logo="logos/fceb78f1770f22d7.svg" group-title="卫视",陕西卫视
+http://192.168.8.100/rtp://239.61.4.40:1025
+#EXTINF:-1 tvg-id="深圳卫视" tvg-name="深圳卫视" tvg-logo="logos/032b961037ba7e95.svg" group-title="卫视",深圳卫视
+http://192.168.8.100/rtp://239.61.4.134:1025
+#EXTINF:-1 tvg-id="四川卫视" tvg-name="四川卫视" tvg-logo="logos/a3e5aaefb19b065b.svg" group-title="卫视",四川卫视
+http://192.168.8.100/rtp://239.61.5.160:1025
+#EXTINF:-1 tvg-id="吉林卫视" tvg-name="吉林卫视" tvg-logo="logos/d74b7ab1c9806257.svg" group-title="卫视",吉林卫视
+http://192.168.8.100/rtp://239.61.5.109:1025
+#EXTINF:-1 tvg-id="宁夏卫视" tvg-name="宁夏卫视" tvg-logo="logos/c58d5aad3ed9b393.svg" group-title="卫视",宁夏卫视
+http://192.168.8.100/rtp://239.61.4.58:1025
+#EXTINF:-1 tvg-id="青海卫视" tvg-name="青海卫视" tvg-logo="logos/5b39cf25d99e1cdb.svg" group-title="卫视",青海卫视
+http://192.168.8.100/rtp://239.61.4.62:1025
+#EXTINF:-1 tvg-id="浙江卫视" tvg-name="浙江卫视" tvg-logo="logos/9d6534967755d2e9.svg" group-title="卫视",浙江卫视
+http://192.168.8.100/rtp://239.61.4.29:1025
+#EXTINF:-1 tvg-id="三沙卫视" tvg-name="三沙卫视" tvg-logo="logos/d98cddf6388a5d1d.svg" group-title="卫视",三沙卫视
+http://192.168.8.100/rtp://239.61.5.191:1025
+#EXTINF:-1 tvg-id="内蒙古卫视" tvg-name="内蒙古卫视" tvg-logo="logos/9e9cf40f5170fa20.svg" group-title="卫视",内蒙古卫视
+http://192.168.8.100/rtp://239.61.5.112:1025
+#EXTINF:-1 tvg-id="新疆卫视" tvg-name="新疆卫视" tvg-logo="logos/128f1f24b204eeef.svg" group-title="卫视",新疆卫视
+http://192.168.8.100/rtp://239.61.5.113:1025
+#EXTINF:-1 tvg-id="西藏卫视" tvg-name="西藏卫视" tvg-logo="logos/c541dfd4e1a56bb8.svg" group-title="卫视",西藏卫视
+http://192.168.8.100/rtp://239.61.5.115:1025
+#EXTINF:-1 tvg-id="云南卫视" tvg-name="云南卫视" tvg-logo="logos/93a23960616caee2.svg" group-title="卫视",云南卫视
+http://192.168.8.100/rtp://239.61.4.63:1025
+#EXTINF:-1 tvg-id="重庆卫视" tvg-name="重庆卫视" tvg-logo="logos/deaffc4c8303764b.svg" group-title="卫视",重庆卫视
+http://192.168.8.100/rtp://239.61.5.159:1025
+#EXTINF:-1 tvg-id="安徽卫视" tvg-name="安徽卫视" tvg-logo="logos/d8c9e1a1b791a9e0.svg" group-title="卫视",安徽卫视
+http://192.168.8.100/rtp://239.61.5.157:1025
+#EXTINF:-1 tvg-id="福建电视剧" tvg-name="福建电视剧" tvg-logo="logos/09ac3af0f6c57211.svg" group-title="地方本地台",福建电视剧
+http://192.168.8.100/rtp://239.61.4.5:1025
+#EXTINF:-1 tvg-id="福建公共" tvg-name="福建公共" tvg-logo="logos/0071e048a888dcf4.svg" group-title="地方本地台",福建公共
+http://192.168.8.100/rtp://239.61.4.3:1025
+#EXTINF:-1 tvg-id="福建教育频道" tvg-name="福建教育频道" tvg-logo="logos/1f2ec9d0c584d5ee.svg" group-title="地方本地台",福建教育频道
+http://192.168.8.100/rtp://239.61.5.60:1025
+#EXTINF:-1 tvg-id="福建经济生活" tvg-name="福建经济生活" tvg-logo="logos/0ce1e7b203f0a08a.svg" group-title="地方本地台",福建经济生活
+http://192.168.8.100/rtp://239.61.4.7:1025
+#EXTINF:-1 tvg-id="福建旅游" tvg-name="福建旅游" tvg-logo="logos/0fb00aa4cc7d7120.svg" group-title="地方本地台",福建旅游
+http://192.168.8.100/rtp://239.61.4.6:1025
+#EXTINF:-1 tvg-id="福建少儿" tvg-name="福建少儿" tvg-logo="logos/9b3592aae9d8712b.svg" group-title="地方本地台",福建少儿
+http://192.168.8.100/rtp://239.61.4.9:1025
+#EXTINF:-1 tvg-id="福建体育" tvg-name="福建体育" tvg-logo="logos/1c04aafa294b1936.svg" group-title="地方本地台",福建体育
+http://192.168.8.100/rtp://239.61.5.44:1025
+#EXTINF:-1 tvg-id="福建新闻" tvg-name="福建新闻" tvg-logo="logos/8480bf26def06d5b.svg" group-title="地方本地台",福建新闻
+http://192.168.8.100/rtp://239.61.4.4:1025
+#EXTINF:-1 tvg-id="福建综合" tvg-name="福建综合" tvg-logo="logos/2074c468aaa67e6f.svg" group-title="地方本地台",福建综合
+http://192.168.8.100/rtp://239.61.4.1:1025
+#EXTINF:-1 tvg-id="福州新闻" tvg-name="福州新闻" tvg-logo="logos/060e3a0186a5f9ee.svg" group-title="地方本地台",福州新闻
+http://192.168.8.100/rtp://239.61.5.97:1025
+#EXTINF:-1 tvg-id="龙岩新闻" tvg-name="龙岩新闻" tvg-logo="logos/0e4b854dd4031de7.svg" group-title="地方本地台",龙岩新闻
+http://192.168.8.100/rtp://239.61.5.95:1025
+#EXTINF:-1 tvg-id="南平新闻" tvg-name="南平新闻" tvg-logo="logos/b1b2a5979942f8d6.svg" group-title="地方本地台",南平新闻
+http://192.168.8.100/rtp://239.61.5.92:1025
+#EXTINF:-1 tvg-id="宁德新闻" tvg-name="宁德新闻" tvg-logo="logos/f15ebed511eb7787.svg" group-title="地方本地台",宁德新闻
+http://192.168.8.100/rtp://239.61.5.96:1025
+#EXTINF:-1 tvg-id="莆田新闻" tvg-name="莆田新闻" tvg-logo="logos/8979398c45448d54.svg" group-title="地方本地台",莆田新闻
+http://192.168.8.100/rtp://239.61.5.94:1025
+#EXTINF:-1 tvg-id="泉州新闻" tvg-name="泉州新闻" tvg-logo="logos/705eecdf10b5ea19.svg" group-title="地方本地台",泉州新闻
+http://192.168.8.100/rtp://239.61.5.98:1025
+#EXTINF:-1 tvg-id="融媒体直播" tvg-name="融媒体直播" tvg-logo="logos/a89592919c1a4c2a.svg" group-title="地方本地台",融媒体直播
+http://192.168.8.100/rtp://239.61.4.142:1025
+#EXTINF:-1 tvg-id="三明慢直播1" tvg-name="三明慢直播1" tvg-logo="logos/36be6d2489b246a3.svg" group-title="地方本地台",三明慢直播1
+http://192.168.8.100/rtp://239.61.4.191:1025
+#EXTINF:-1 tvg-id="三明慢直播2" tvg-name="三明慢直播2" tvg-logo="logos/df3e9139c8307812.svg" group-title="地方本地台",三明慢直播2
+http://192.168.8.100/rtp://239.61.4.192:1025
+#EXTINF:-1 tvg-id="三明慢直播3" tvg-name="三明慢直播3" tvg-logo="logos/ea43263b533a47c4.svg" group-title="地方本地台",三明慢直播3
+http://192.168.8.100/rtp://239.61.4.193:1025
+#EXTINF:-1 tvg-id="三明新闻" tvg-name="三明新闻" tvg-logo="logos/42910f552bac2ec1.svg" group-title="地方本地台",三明新闻
+http://192.168.8.100/rtp://239.61.5.93:1025
+#EXTINF:-1 tvg-id="厦门1套" tvg-name="厦门1套" tvg-logo="logos/544f21791b843dd5.svg" group-title="地方本地台",厦门1套
+http://192.168.8.100/rtp://239.61.5.99:1025
+#EXTINF:-1 tvg-id="松溪慢直播" tvg-name="松溪慢直播" tvg-logo="logos/283245795347948f.svg" group-title="地方本地台",松溪慢直播
+http://192.168.8.100/rtp://239.61.4.141:1025
+#EXTINF:-1 tvg-id="漳州新闻" tvg-name="漳州新闻" tvg-logo="logos/e67fa3186c4c574b.svg" group-title="地方本地台",漳州新闻
+http://192.168.8.100/rtp://239.61.5.91:1025
+#EXTINF:-1 tvg-id="CHC动作频道" tvg-name="CHC动作频道" tvg-logo="logos/d39f83c6b1c65ab3.svg" group-title="其他",CHC动作频道
+http://192.168.8.100/rtp://239.61.4.169:1025
+#EXTINF:-1 tvg-id="爱上4K" tvg-name="爱上4K" tvg-logo="logos/d44b38139ca845de.svg" group-title="其他",爱上4K
+http://192.168.8.100/rtp://239.61.5.164:1025
+#EXTINF:-1 tvg-id="百姓健康" tvg-name="百姓健康" tvg-logo="logos/c25779617f2cf363.svg" group-title="其他",百姓健康
+http://192.168.8.100/rtp://239.61.4.182:1025
+#EXTINF:-1 tvg-id="财富天下" tvg-name="财富天下" tvg-logo="logos/66c59cf0665bdf26.svg" group-title="其他",财富天下
+http://192.168.8.100/rtp://239.61.4.186:1025
+#EXTINF:-1 tvg-id="茶频道" tvg-name="茶频道" tvg-logo="logos/5164c886835e0cd4.svg" group-title="其他",茶频道
+http://192.168.8.100/rtp://239.61.4.167:1025
+#EXTINF:-1 tvg-id="车迷" tvg-name="车迷" tvg-logo="logos/bcbb810353a18ad7.svg" group-title="其他",车迷
+http://192.168.8.100/rtp://239.61.4.178:1025
+#EXTINF:-1 tvg-id="党建频道" tvg-name="党建频道" tvg-logo="logos/bc673ef35197da0c.svg" group-title="其他",党建频道
+http://192.168.8.100/rtp://239.61.5.50:1025
+#EXTINF:-1 tvg-id="党建频道2" tvg-name="党建频道2" tvg-logo="logos/99959fd952fb03c4.svg" group-title="其他",党建频道2
+http://192.168.8.100/rtp://239.61.5.57:1025
+#EXTINF:-1 tvg-id="动漫秀场" tvg-name="动漫秀场" tvg-logo="logos/481856f938b9ee83.svg" group-title="其他",动漫秀场
+http://192.168.8.100/rtp://239.61.5.32:1025
+#EXTINF:-1 tvg-id="都市剧场" tvg-name="都市剧场" tvg-logo="logos/90f4c2ccd33174ad.svg" group-title="其他",都市剧场
+http://192.168.8.100/rtp://239.61.5.33:1025
+#EXTINF:-1 tvg-id="发现之旅" tvg-name="发现之旅" tvg-logo="logos/1b684948071458a1.svg" group-title="其他",发现之旅
+http://192.168.8.100/rtp://239.61.4.189:1025
+#EXTINF:-1 tvg-id="法治天地" tvg-name="法治天地" tvg-logo="logos/8cae3f85443b01bf.svg" group-title="其他",法治天地
+http://192.168.8.100/rtp://239.61.4.77:1025
+#EXTINF:-1 tvg-id="高网频道" tvg-name="高网频道" tvg-logo="logos/4e25b9b35e94be61.svg" group-title="其他",高网频道
+http://192.168.8.100/rtp://239.61.4.130:1025
+#EXTINF:-1 tvg-id="股评汇" tvg-name="股评汇" tvg-logo="logos/1c394fab616edf96.svg" group-title="其他",股评汇
+http://192.168.8.100/rtp://239.61.4.94:1025
+#EXTINF:-1 tvg-id="哈哈炫动" tvg-name="哈哈炫动" tvg-logo="logos/caf6f37591b5097c.svg" group-title="其他",哈哈炫动
+http://192.168.8.100/rtp://239.61.4.72:1025
+#EXTINF:-1 tvg-id="欢笑剧场" tvg-name="欢笑剧场" tvg-logo="logos/36c9a6816245f836.svg" group-title="其他",欢笑剧场
+http://192.168.8.100/rtp://239.61.5.30:1025
+#EXTINF:-1 tvg-id="环球旅游" tvg-name="环球旅游" tvg-logo="logos/d9b99dab33391553.svg" group-title="其他",环球旅游
+http://192.168.8.100/rtp://239.61.4.180:1025
+#EXTINF:-1 tvg-id="纪实频道" tvg-name="纪实频道" tvg-logo="logos/6654a3af8252a7bb.svg" group-title="其他",纪实频道
+http://192.168.8.100/rtp://239.61.5.51:1025
+#EXTINF:-1 tvg-id="家庭理财" tvg-name="家庭理财" tvg-logo="logos/8df13b3ef980d9bd.svg" group-title="其他",家庭理财
+http://192.168.8.100/rtp://239.61.4.185:1025
+#EXTINF:-1 tvg-id="嘉佳卡通" tvg-name="嘉佳卡通" tvg-logo="logos/daf69c8158956bf0.svg" group-title="其他",嘉佳卡通
+http://192.168.8.100/rtp://239.61.4.74:1025
+#EXTINF:-1 tvg-id="交通广播" tvg-name="交通广播" tvg-logo="logos/7c16bfc419de676c.svg" group-title="其他",交通广播
+http://192.168.8.100/rtp://239.61.5.155:1025
+#EXTINF:-1 tvg-id="金色频道" tvg-name="金色频道" tvg-logo="logos/51cf3afcedf14e1e.svg" group-title="其他",金色频道
+http://192.168.8.100/rtp://239.61.4.80:1025
+#EXTINF:-1 tvg-id="金鹰纪实" tvg-name="金鹰纪实" tvg-logo="logos/875348ad0307b998.svg" group-title="其他",金鹰纪实
+http://192.168.8.100/rtp://239.61.5.171:1025
+#EXTINF:-1 tvg-id="金鹰卡通" tvg-name="金鹰卡通" tvg-logo="logos/af298606f5bead29.svg" group-title="其他",金鹰卡通
+http://192.168.8.100/rtp://239.61.5.107:1025
+#EXTINF:-1 tvg-id="聚鲨环球精选" tvg-name="聚鲨环球精选" tvg-logo="logos/5a7e3dad0d7fd829.svg" group-title="其他",聚鲨环球精选
+http://192.168.8.100/rtp://239.61.4.190:1025
+#EXTINF:-1 tvg-id="卡酷卡通" tvg-name="卡酷卡通" tvg-logo="logos/744f55e300780e60.svg" group-title="其他",卡酷卡通
+http://192.168.8.100/rtp://239.61.5.108:1025
+#EXTINF:-1 tvg-id="快乐垂钓" tvg-name="快乐垂钓" tvg-logo="logos/6178e21b7dcd84b1.svg" group-title="其他",快乐垂钓
+http://192.168.8.100/rtp://239.61.5.189:1025
+#EXTINF:-1 tvg-id="快乐购物" tvg-name="快乐购物" tvg-logo="logos/27476b9d1903d6df.svg" group-title="其他",快乐购物
+http://192.168.8.100/rtp://239.61.5.192:1025
+#EXTINF:-1 tvg-id="老故事频道" tvg-name="老故事频道" tvg-logo="logos/f95ee7166f25b7f1.svg" group-title="其他",老故事频道
+http://192.168.8.100/rtp://239.61.4.200:1025
+#EXTINF:-1 tvg-id="梨园" tvg-name="梨园" tvg-logo="logos/43c5ca4f3dd610da.svg" group-title="其他",梨园
+http://192.168.8.100/rtp://239.61.4.170:1025
+#EXTINF:-1 tvg-id="全纪实" tvg-name="全纪实" tvg-logo="logos/0895658421f33768.svg" group-title="其他",全纪实
+http://192.168.8.100/rtp://239.61.5.31:1025
+#EXTINF:-1 tvg-id="生活时尚" tvg-name="生活时尚" tvg-logo="logos/1595193cfdd3f922.svg" group-title="其他",生活时尚
+http://192.168.8.100/rtp://239.61.5.25:1025
+#EXTINF:-1 tvg-id="四海钓鱼" tvg-name="四海钓鱼" tvg-logo="logos/686b1ab30eac12d2.svg" group-title="其他",四海钓鱼
+http://192.168.8.100/rtp://239.61.4.183:1025
+#EXTINF:-1 tvg-id="文物宝库" tvg-name="文物宝库" tvg-logo="logos/0134ba026d265c34.svg" group-title="其他",文物宝库
+http://192.168.8.100/rtp://239.61.4.171:1025
+#EXTINF:-1 tvg-id="武术世界" tvg-name="武术世界" tvg-logo="logos/89d3d0a6bd255852.svg" group-title="其他",武术世界
+http://192.168.8.100/rtp://239.61.4.172:1025
+#EXTINF:-1 tvg-id="先锋乒羽" tvg-name="先锋乒羽" tvg-logo="logos/106f6892d2721048.svg" group-title="其他",先锋乒羽
+http://192.168.8.100/rtp://239.61.4.168:1025
+#EXTINF:-1 tvg-id="新动漫" tvg-name="新动漫" tvg-logo="logos/1b40f6a7388832f3.svg" group-title="其他",新动漫
+http://192.168.8.100/rtp://239.61.4.173:1025
+#EXTINF:-1 tvg-id="新闻综合广播" tvg-name="新闻综合广播" tvg-logo="logos/612f3ed5731b8144.svg" group-title="其他",新闻综合广播
+http://192.168.8.100/rtp://239.61.5.154:1025
+#EXTINF:-1 tvg-id="央广购物" tvg-name="央广购物" tvg-logo="logos/9bfda63480f9c4bb.svg" group-title="其他",央广购物
+http://192.168.8.100/rtp://239.61.5.106:1025
+#EXTINF:-1 tvg-id="优购物" tvg-name="优购物" tvg-logo="logos/40050c566ad9eb76.svg" group-title="其他",优购物
+http://192.168.8.100/rtp://239.61.5.131:1025
+#EXTINF:-1 tvg-id="优优宝贝" tvg-name="优优宝贝" tvg-logo="logos/593fb016d258f513.svg" group-title="其他",优优宝贝
+http://192.168.8.100/rtp://239.61.4.179:1025
+#EXTINF:-1 tvg-id="游戏风云" tvg-name="游戏风云" tvg-logo="logos/18cca3796e9ae425.svg" group-title="其他",游戏风云
+http://192.168.8.100/rtp://239.61.5.29:1025
+#EXTINF:-1 tvg-id="中国气象" tvg-name="中国气象" tvg-logo="logos/f371226d80e3ecfd.svg" group-title="其他",中国气象
+http://192.168.8.100/rtp://239.61.4.66:1025
+#EXTINF:-1 tvg-id="中华特产" tvg-name="中华特产" tvg-logo="logos/3b9a97e540ed9c86.svg" group-title="其他",中华特产
+http://192.168.8.100/rtp://239.61.4.177:1025
+#EXTINF:-1 tvg-id="中学生" tvg-name="中学生" tvg-logo="logos/460a867807e126bd.svg" group-title="其他",中学生
+http://192.168.8.100/rtp://239.61.4.188:1025
