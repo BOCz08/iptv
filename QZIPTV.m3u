@@ -42,7 +42,7 @@ http://192.168.8.1:4022/rtp/239.61.4.141:1025
 #EXTINF:-1 tvg-id="漳州新闻" tvg-name="漳州新闻" tvg-logo="https://live.fanmingming.cn/tv/%E6%BC%B3%E5%B7%9E%E6%96%B0%E9%97%BB.png" group-title="福建",漳州新闻
 http://192.168.8.1:4022/rtp/239.61.5.91:1025
 #EXTINF:-1 tvg-id="爱上4K" tvg-name="爱上4K" tvg-logo="https://live.fanmingming.cn/tv/%E7%88%B1%E4%B8%8A4K.png" group-title="4K频道",爱上4K
-http://192.168.8.1:4022/rtp/239.61.3.3:9536
+http://192.168.8.1:4022/rtp/239.61.5.164:1025
 #EXTINF:-1 tvg-id="东方卫视4K" tvg-name="东方卫视4K" tvg-logo="https://live.fanmingming.cn/tv/%E4%B8%9C%E6%96%B9%E5%8D%AB%E8%A7%86.png" group-title="4K频道",东方卫视4K
 http://192.168.8.1:4022/rtp/239.61.4.215:1025
 #EXTINF:-1 tvg-id="江苏卫视4K" tvg-name="江苏卫视4K" tvg-logo="https://live.fanmingming.cn/tv/%E6%B1%9F%E8%8B%8F%E5%8D%AB%E8%A7%86.png" group-title="4K频道",江苏卫视4K
